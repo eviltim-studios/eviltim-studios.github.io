@@ -1,0 +1,30 @@
+@font-face { font-family: Michroma; src: url(fonts/Michroma-Regular.ttf); font-display: swap }
+body { margin: 0; background: #000 }
+img { max-width: 100% }
+a { color: #fff } a:hover { opacity: .8 }
+.div-1 { background: #000000; color: #ffffff; font-family: system-ui, sans-serif; min-height: 100% }
+.div-2 { max-width: 1040px; margin: 0 auto; padding: 0 24px }
+.header-1 { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px; padding: 40px 0 56px }
+.h1-1 { margin: 0; width: 100%; max-width: 480px }
+.img-1 { width: 100%; height: auto; display: block }
+.p-1 { margin: 0; font-size: 20px; line-height: 1.6; color: #dddddd }
+.section-1 { display: flex; flex-direction: column; gap: 32px; align-items: center; text-align: center; padding: 64px 0; border-top: 1px solid #2a2a2a }
+.div-3 { display: flex; flex-direction: column; gap: 20px; align-items: center }
+.div-4 { font-size: 13px; color: #b3b3b3; letter-spacing: 2px }
+.h2-1 { font-family: Michroma, sans-serif; font-weight: 400; margin: 0; font-size: 30px }
+.p-2 { margin: 0; font-size: 18px; line-height: 1.6; color: #dddddd; max-width: 520px }
+.div-5 { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: center }
+.a-1 { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 4px; text-decoration: none; font-size: 15px; background: #ffffff; color: #000000 }
+.a-2 { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 4px; text-decoration: none; font-size: 15px; border: 1px solid #ffffff; color: #ffffff }
+.div-6 { display: flex; gap: 16px; justify-content: center; width: 100% }
+.div-7 { flex: 1 1 0; min-width: 0; max-width: 240px }
+.img-2 { width: 100%; max-width: 240px; height: auto; border-radius: 16px; border: 1px solid #333333; display: block }
+.section-2 { padding: 64px 0; border-top: 1px solid #2a2a2a; display: flex; flex-direction: column; gap: 20px; align-items: center; text-align: center }
+.h2-2 { font-family: Michroma, sans-serif; font-weight: 400; margin: 0; font-size: 30px; line-height: 1.4 }
+.p-3 { margin: 0; font-size: 18px; line-height: 1.6; color: #dddddd; max-width: 520px }
+.div-8 { display: flex; gap: 16px; justify-content: center; width: 100%; margin-top: 12px }
+.img-3 { width: 100%; height: auto; border-radius: 16px; border: 1px solid #333333; display: block }
+.footer-1 { border-top: 1px solid #2a2a2a; padding: 56px 0; display: flex; flex-direction: column; gap: 16px; align-items: center; text-align: center }
+.h2-3 { font-family: Michroma, sans-serif; font-weight: 400; margin: 0; font-size: 20px }
+.a-3 { display: inline-flex; align-items: center; min-height: 44px; font-size: 18px }
+.div-9 { font-size: 13px; color: #999999 }

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-label="eviltim cat">
+<title>eviltim cat</title>
+<rect width="400" height="400" fill="#000000"/>
+<g transform="translate(0,20)" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="7" d="M72,152 Q58,92 76,30 Q120,58 152,86 Q200,72 250,84 Q286,54 330,33 Q343,96 333,152 Q352,232 300,290 Q200,346 100,292 Q48,232 72,152 Z"/>
+<path stroke-width="5" d="M89,85 L91,58 L117,78"/>
+<path stroke-width="5" d="M316,85 L315,60 L287,78"/>
+<path fill="#ffffff" stroke-width="2" d="M90,129 Q202,94 314,108 Q202,112 90,129 Z"/>
+<circle cx="136" cy="170" r="34" stroke-width="7"/>
+<circle cx="268" cy="170" r="34" stroke-width="7"/>
+<path stroke-width="5" d="M103,160 Q136,148 169,161"/>
+<circle cx="122" cy="177" r="9" fill="#ffffff" stroke="none"/>
+<path stroke-width="5" d="M301,160 Q268,148 235,161"/>
+<circle cx="282" cy="177" r="9" fill="#ffffff" stroke="none"/>
+<path d="M191,206 L213,206 L202,218 Z" fill="#ffffff" stroke-width="3"/>
+<path stroke-width="7" d="M202,218 Q200,238 182,239 Q167,239 163,228"/>
+<path stroke-width="7" d="M202,218 Q205,237 224,237 Q238,236 241,224"/>
+<path stroke-width="5" d="M194,233 Q201,254 210,233"/>
+<path stroke-width="4" d="M122,214 L50,203"/>
+<path stroke-width="4" d="M124,228 L56,240"/>
+<path stroke-width="4" d="M284,211 L356,197"/>
+<path stroke-width="4" d="M282,225 L351,235"/>
+</g>
+</svg>
