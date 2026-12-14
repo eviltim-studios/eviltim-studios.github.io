@@ -9,6 +9,7 @@ The eviltim studios website, served by GitHub Pages at https://eviltim-studios.g
 | `assets/img/badge-*.svg` | Official store badges, copied from `brand/templates/store-sticker/badges/`. Use as-is: Apple and Google forbid recolouring, redrawing or cropping them. Keep both at the same height (48 px). |
 | `assets/img/qr-clogger-*.svg` | Store QR codes, copied from `clogger/marketing/sticker/`. Transparent background: CSS gives them a white tile. Shown only on desktop (mouse and 768 px+), where scanning with a phone makes sense. |
 | `404.html` | Not-found page. GitHub Pages serves it for any missing path, so its links are root-absolute (`/assets/...`), not relative |
+| Screenshot file names | Give a replaced screenshot a new name (e.g. `-v2`, `-v3`) instead of overwriting it: Pages and browsers cache images, so a file with the same name can keep showing the old picture |
 | `clogger-privacy/` | Clogger privacy policy. Google Play links here: don't move it |
 
 `/tether/` is not in this repo: it is the `tether` repo's own Pages site.
