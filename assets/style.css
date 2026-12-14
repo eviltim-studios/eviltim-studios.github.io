@@ -34,3 +34,4 @@ a { color: #fff } a:hover { opacity: .8 }
 .img-5 { display: block; width: 132px; height: 132px; background: #ffffff; border-radius: 4px }
 .p-4 { margin: 0; font-size: 13px; color: #b3b3b3 }
 @media (min-width: 768px) and (hover: hover) and (pointer: fine) { .div-10 { display: flex } }
+.a-5 { display: block; width: 100%; max-width: 480px }
