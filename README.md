@@ -6,6 +6,8 @@ The eviltim studios website, served by GitHub Pages at https://eviltim-studios.g
 | --- | --- |
 | `index.html`, `assets/style.css` | Home page |
 | `assets/img/`, `assets/fonts/` | Logos and font (from the `brand` repo), game screenshots |
+| `assets/img/badge-*.svg` | Official store badges, copied from `brand/templates/store-sticker/badges/`. Use as-is: Apple and Google forbid recolouring, redrawing or cropping them. Keep both at the same height (48 px). |
+| `assets/img/qr-clogger-*.svg` | Store QR codes, copied from `clogger/marketing/sticker/`. Transparent background: CSS gives them a white tile. Shown only on desktop (mouse and 768 px+), where scanning with a phone makes sense. |
 | `clogger-privacy/` | Clogger privacy policy. Google Play links here: don't move it |
 
 `/tether/` is not in this repo: it is the `tether` repo's own Pages site.
